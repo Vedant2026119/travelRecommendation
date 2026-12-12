@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TravelBloom - Explore Dream Destinations</title>
+  <link rel="stylesheet" href="travel_recommendation.css">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar">
+    <div class="logo">
+      <span>✈️ TravelBloom</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#home" onclick="showSection('home')">Home</a></li>
+      <li><a href="#about" onclick="showSection('about')">About Us</a></li>
+      <li><a href="#contact" onclick="showSection('contact')">Contact Us</a></li>
+    </ul>
+    <div class="search-container" id="search-bar">
+      <input type="text" id="conditionInput" placeholder="Enter destination or keyword (e.g., beach, temple, country)">
+      <button id="btnSearch">Search</button>
+      <button id="btnClear">Clear</button>
+    </div>
+  </nav>
+
+  <!-- Main Content Area -->
+  <div class="hero-wrapper">
+    <!-- Social Media Sidebar -->
+    <div class="social-sidebar">
+      <div class="line"></div>
+      <a href="#" title="Twitter">𝕏</a>
+      <a href="#" title="Facebook">f</a>
+      <a href="#" title="Instagram">📷</a>
+      <a href="#" title="YouTube">▶</a>
+    </div>
+
+    <!-- Home Section -->
+    <section id="home" class="page-section active">
+      <div class="home-content">
+        <h1>EXPLORE<br>DREAM<br>DESTINATION</h1>
+        <p>
+          It encourages exploration of unfamiliar territories, embracing diverse cultures and landscapes, 
+          while pursuing the desired destination that captivates the heart and ignites a sense of wonder.
+        </p>
+        <button class="btn-book" onclick="document.getElementById('conditionInput').focus()">BOOK NOW</button>
+      </div>
+      
+      <!-- Search Results Display -->
+      <div id="resultContainer" class="results-grid"></div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="page-section">
+      <div class="about-content">
+        <h1>ABOUT US</h1>
+        <div class="about-box">
+          <p>
+            Welcome to <strong>TravelBloom</strong>! We are a team of passionate travelers and tech enthusiasts 
+            dedicated to helping you discover the best destinations across the globe. Our mission is to make 
+            travel planning effortless, inspiring, and tailored to your interests—whether you seek serene beaches, 
+            historic temples, or vibrant cities.
+          </p>
+        </div>
+
+        <div class="team-section">
+          <h2>Our Team</h2>
+          <div class="team-cards">
+            <div class="team-card">
+              <h3>John Doe</h3>
+              <p>John is responsible for overall vision and strategy.</p>
+              <span class="role-badge">CEO</span>
+            </div>
+            <div class="team-card">
+              <h3>Celina Thomas</h3>
+              <p>Celina leads global partnerships and destination curation.</p>
+              <span class="role-badge">Team Lead</span>
+            </div>
+            <div class="team-card">
+              <h3>Mike Tyson</h3>
+              <p>Mike manages customer experience and travel logistics.</p>
+              <span class="role-badge">Delivery Head</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Us Section -->
+    <section id="contact" class="page-section">
+      <div class="contact-content">
+        <div class="contact-info">
+          <h1>CONTACT US</h1>
+          <p>Get in touch with us for personalized travel recommendations or queries.</p>
+        </div>
+        <form id="contactForm" class="contact-form">
+          <label for="name">Name</label>
+          <input type="text" id="name" placeholder="Enter your name" required>
+
+          <label for="email">Email</label>
+          <input type="email" id="email" placeholder="Enter your email" required>
+
+          <label for="message">Message</label>
+          <textarea id="message" rows="5" placeholder="Enter your message" required></textarea>
+
+          <button type="submit" class="btn-submit">Submit</button>
+        </form>
+      </div>
+    </section>
+  </div>
+
+  <script src="travel_recommendation.js"></script>
+</body>
+</html>
